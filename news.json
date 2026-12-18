@@ -1,6 +1,15 @@
 {
-  "generated_at": "2026-12-18T12:56:22.305976+00:00",
+  "generated_at": "2026-12-18T22:07:01.228864+00:00",
   "items": [
+    {
+      "title": "Taipower applies to restart second nuclear power plant",
+      "url": "https://www.world-nuclear-news.org/articles/taipower-applies-to-restart-second-nuclear-power-plant",
+      "source": "World Nuclear News",
+      "published": "2026-12-18T15:23:36+00:00",
+      "date": "Dec 18, 2026",
+      "cat": "Industry",
+      "summary": "Taiwan Power Company has applied to the Nuclear Safety Commission for the renewal of the operating licence of the Kuosheng nuclear power plant, together with a plan for the…"
+    },
     {
       "title": "US data centre developer to evaluate Xe-100 deployment",
       "url": "https://www.world-nuclear-news.org/articles/us-data-centre-developer-to-evaluate-xe-100-deployment",
@@ -11,49 +20,40 @@
       "summary": "Tract, a developer of data centre campuses, has entered into a strategic partnership with X-energy to explore the construction of up to 24 Xe-100 high-temperature gas-cooled…"
     },
     {
-      "title": "U.S. and Poland deepen nuclear energy cooperation, eye new reactor projects",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbWhJTzhPWTdCQ28wemNaLTFxRVpwX2x2VTdKbmVfTVhybTZtUTYzbDlNMmVqWUdMN2lHaDNBdzllT1QtVTc2cVNuQTBOMTZXeC15MEN3bmNvck9fQi1xQkVRVl9DeDRGNjYyaFM0V3ZpMHZINEJmcXJUQnZCQnhwdHJrMEZNeThibjZoeEs3azY3RmlUS1o4Zlc3NFV2QTFxVXZHb3FqczNPVk1aLWZnTDg4VXA2c3h4ekRMUDd5MzQ3WklEemhQREdYSzctU1ljdjFybURIUQ?oc=5",
-      "source": "INSIGHT EU MONITORING",
-      "published": "2026-12-18T11:23:12+00:00",
-      "date": "Dec 18, 2026",
-      "cat": "News",
-      "summary": ""
-    },
-    {
-      "title": "Tract and X-energy partner to explore nuclear power for data centers",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd3NpOTVrUjNlLXlPTkE1OS1VLXNBb3NIUlFKYVJuUWc2VmVDbEdFTk44YUV5aXJ4Nlppd0t1bENqYWdVUng5bkVoTUVuUlNqZnNWOHBMN25yVW1mY0c3d0ZYaTNBOHpWYVJzY0RLOUNzcUxKaXJibkthbzBldFdJZUMxTHhRMktKTjBDRU53?oc=5",
-      "source": "W.Media",
-      "published": "2026-12-18T08:35:00+00:00",
-      "date": "Dec 18, 2026",
-      "cat": "News",
-      "summary": ""
-    },
-    {
-      "title": "Singapore explores nuclear power ties with US, G20",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNFRSQWlaOVM4NjJwLWJZbjUxZC1xcmZVc2lVT2s3ZEJWdUsyYnFFNTRGNDNYcElQMkhsNHlwMXV3TzFWeVJCOVZMbndPNE1LTmJMczNJQ0RFOEFNb3R1NHJKYmFjZzhxU1FObnhGdDVxSUlqVGZPNmxfQXNmeWxMS2tVX01CRF8tX0h2aWtXemVycDhYWFM5LUp3?oc=5",
-      "source": "Yahoo",
-      "published": "2026-12-18T06:06:00+00:00",
-      "date": "Dec 18, 2026",
-      "cat": "News",
-      "summary": ""
-    },
-    {
-      "title": "First criticality for Kaleidos microreactor",
-      "url": "https://www.world-nuclear-news.org/articles/first-criticality-for-kaleidos-microreactor",
+      "title": "TVO, Westinghouse sign long-term ATLAS fuel contract",
+      "url": "https://www.world-nuclear-news.org/articles/tvo-westinghouse-sign-long-term-atlas-fuel-contract",
       "source": "World Nuclear News",
-      "published": "2026-12-17T14:13:42+00:00",
-      "date": "Dec 17, 2026",
-      "cat": "News",
-      "summary": "Radiant's microreactor has become the sixth US Department of Energy-authorised advanced reactor to achieve criticality and is the first reactor to do so at the new DOME test bed."
-    },
-    {
-      "title": "Blykalla applies for pre-licensing assessment of SMR",
-      "url": "https://www.world-nuclear-news.org/articles/blykalla-applies-for-pre-licensing-assessment-of-smr",
-      "source": "World Nuclear News",
-      "published": "2026-12-17T13:56:40+00:00",
-      "date": "Dec 17, 2026",
+      "published": "2026-12-18T12:16:10+00:00",
+      "date": "Dec 18, 2026",
       "cat": "Technology",
-      "summary": "Swedish lead-cooled small modular reactor technology developer Blykalla has become the first company to apply to the Swedish Radiation Safety Authority for a preliminary decision…"
+      "summary": "Following on from the first deployment of Westinghouse's ATLAS fuel in Olkiluoto 3, Finnish power company Teollisuuden Voima Oyj has signed a long-term contract with the company…"
+    },
+    {
+      "title": "Colorado utility considers deploying Xcimer fusion plant",
+      "url": "https://www.world-nuclear-news.org/articles/colorado-utility-considers-deploying-xcimer-fusion-plant",
+      "source": "World Nuclear News",
+      "published": "2026-12-18T12:03:46+00:00",
+      "date": "Dec 18, 2026",
+      "cat": "Technology",
+      "summary": "US laser fusion company Xcimer has signed a memorandum of understanding with community-owned public power utility Platte River Power Authority to assess the potential for a…"
+    },
+    {
+      "title": "Installation of Bailong 2 containment starts",
+      "url": "https://www.world-nuclear-news.org/articles/installation-of-bailong-2-containment-starts",
+      "source": "World Nuclear News",
+      "published": "2026-12-18T10:57:46+00:00",
+      "date": "Dec 18, 2026",
+      "cat": "Industry",
+      "summary": "The containment vessel bottom head has been hoisted into place for unit 2 of the Bailong nuclear power plant in the Guangxi Zhuang Autonomous Region of southern China, State…"
+    },
+    {
+      "title": "Upgraded fuel developed for Akademik Lomonosov",
+      "url": "https://www.world-nuclear-news.org/articles/upgraded-fuel-developed-for-akademik-lomonosov",
+      "source": "World Nuclear News",
+      "published": "2026-12-18T10:11:07+00:00",
+      "date": "Dec 18, 2026",
+      "cat": "Technology",
+      "summary": "A new generation of fuel has been developed which will extend the time between refuellings from three years to four years for the Akademik Lomonosov floating nuclear power plant…"
     }
   ]
 }
